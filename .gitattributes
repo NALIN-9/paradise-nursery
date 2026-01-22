@@ -1,0 +1,13 @@
+# Auto detect text files and normalize line endings to LF
+* text=auto
+
+# JavaScript files
+*.js eol=lf
+*.jsx eol=lf
+*.json eol=lf
+
+# CSS files
+*.css eol=lf
+
+# Markdown files
+*.md eol=lf
